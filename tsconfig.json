@@ -19,5 +19,19 @@
     "strictInjectionParameters": true,
     "strictInputAccessModifiers": true
   },
-  "files": []
+  "files": [],
+  "references": [
+    {
+      "path": "./projects/profile-card/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/profile-card/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/product-list/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/product-list/tsconfig.spec.json"
+    }
+  ]
 }

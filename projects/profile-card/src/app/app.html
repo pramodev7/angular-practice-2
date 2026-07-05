@@ -1,0 +1,5 @@
+<div class="w-full min-h-screen bg-amber-200 items-center p-10 justify-center flex flex-wrap gap-5">
+  @for(item of profiles; track item.id){
+    <app-profile [id]="item.id" [name]="item.name" [img]="item.img"/>
+  }
+</div>
