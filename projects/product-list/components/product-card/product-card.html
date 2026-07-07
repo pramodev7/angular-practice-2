@@ -1,0 +1,19 @@
+<div class="w-full h-full m-5">
+  <div class="gap-2 m-5 w-100 border-4">
+    <img [src]="product().image" [alt]="`${product().title} image`" height="10" width="60" class="m-3 w-25">
+    <ul>
+
+      <!-- @for (entry of productEntries(); track entry[0]) {
+        <li>{{entry[0]}}: {{entry[1]}}</li>
+      } -->
+
+      <li>{{product().title}}</li>
+      <li>{{product().price}}</li>
+    </ul>
+
+    <div class="flex items-center justify-center w-full p-2">
+      <button class="rounded-xl border-2 w-20" (click)="onPurchase(product())">add</button>
+    </div>
+
+  </div>
+</div>
